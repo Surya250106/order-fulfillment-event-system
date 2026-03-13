@@ -1,0 +1,28 @@
+{
+  "name": "order-consumer-service",
+  "version": "1.0.0",
+  "description": "Consumer service for order fulfillment event processor",
+  "main": "src/consumer.js",
+  "scripts": {
+    "start": "node src/consumer.js",
+    "dev": "nodemon src/consumer.js",
+    "test": "jest"
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1600.0",
+    "dotenv": "^16.4.5",
+    "pg": "^8.11.5",
+    "pino": "^9.0.0",
+    "pino-pretty": "^11.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ]
+  }
+}
